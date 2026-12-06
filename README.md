@@ -1,7 +1,9 @@
 # About Me:
-I'm a Computer Science graduate from *Kingston University*, with a *First-Class Honours*. I enjoy building things end to end, and taking projects all the way to production. I'm actively looking for graduate software engineering roles where I can keep building and continue learning.
+Junior Support Engineer at *Soft Options*, and a Computer Science graduate from *Kingston University* with *First-Class Honours*. I enjoy building things end to end and taking projects all the way to production. I'm currently expanding my skills in C# and .NET.
 
 ## Experience
+- **Junior Support Engineer @ Soft Options** (Oct 2026–Present)  
+  Support users of our software, investigating and resolving technical issues.
 - **Software Engineering Intern @ CSE Connect** (Jun–Aug 2025)  
   Developed a React frontend for an event seating application, consuming a REST API in a 4-person Agile/Scrum team.
 - **Teaching Assistant @ Kingston University** (Sep 2024–Apr 2026)  
